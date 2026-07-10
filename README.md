@@ -102,3 +102,7 @@ WhisperKeyboard is a development prototype. Test the complete workflow on a phys
 - [WhisperKit](https://github.com/argmaxinc/WhisperKit)
 - `AVFoundation`
 - iOS Custom Keyboard Extensions
+
+## License
+
+WhisperKeyboard is available under the [MIT License](LICENSE).
