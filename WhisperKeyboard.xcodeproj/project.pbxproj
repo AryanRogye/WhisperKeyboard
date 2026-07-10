@@ -1,0 +1,605 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9B54F6472FFE1F5F00A6A5CF /* KeyboardAppBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B54F6462FFE1F5900A6A5CF /* KeyboardAppBridge.swift */; };
+		9B54F6482FFE1F5F00A6A5CF /* KeyboardAppBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B54F6462FFE1F5900A6A5CF /* KeyboardAppBridge.swift */; };
+		9BEDE53C2FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9BEDE5352FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9BEDE54E2FFDF5ED00E7AC94 /* ArgmaxOSS in Frameworks */ = {isa = PBXBuildFile; productRef = 9BEDE54D2FFDF5ED00E7AC94 /* ArgmaxOSS */; };
+		9BEDE5512FFE007900E7AC94 /* WhisperKitVideoTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE5502FFE006700E7AC94 /* WhisperKitVideoTranscriber.swift */; };
+		9BEDE5522FFE007900E7AC94 /* WhisperKitVideoTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE5502FFE006700E7AC94 /* WhisperKitVideoTranscriber.swift */; };
+		9BEDE5552FFE008D00E7AC94 /* ArgmaxOSS in Frameworks */ = {isa = PBXBuildFile; productRef = 9BEDE5542FFE008D00E7AC94 /* ArgmaxOSS */; };
+		9BEDE5592FFE00F800E7AC94 /* VoiceRecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE5582FFE00F800E7AC94 /* VoiceRecordingManager.swift */; };
+		9BEDE55A2FFE00F800E7AC94 /* VoiceRecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE5582FFE00F800E7AC94 /* VoiceRecordingManager.swift */; };
+		9BEDE55C2FFE010B00E7AC94 /* Transcript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE55B2FFE010B00E7AC94 /* Transcript.swift */; };
+		9BEDE55D2FFE010B00E7AC94 /* Transcript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE55B2FFE010B00E7AC94 /* Transcript.swift */; };
+		9BEDE55F2FFE012700E7AC94 /* VoiceProcessingRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE55E2FFE012700E7AC94 /* VoiceProcessingRecorder.swift */; };
+		9BEDE5602FFE012700E7AC94 /* VoiceProcessingRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEDE55E2FFE012700E7AC94 /* VoiceProcessingRecorder.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9BEDE53A2FFDF22200E7AC94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9BEDE4FF2FFDF20600E7AC94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9BEDE5342FFDF22200E7AC94;
+			remoteInfo = WhisperKeyboard_KeyboardExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9BEDE5412FFDF22200E7AC94 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9BEDE53C2FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		9B54F6462FFE1F5900A6A5CF /* KeyboardAppBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardAppBridge.swift; sourceTree = "<group>"; };
+		9BEDE5072FFDF20600E7AC94 /* WhisperKeyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhisperKeyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BEDE5352FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WhisperKeyboard_KeyboardExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BEDE5502FFE006700E7AC94 /* WhisperKitVideoTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperKitVideoTranscriber.swift; sourceTree = "<group>"; };
+		9BEDE5582FFE00F800E7AC94 /* VoiceRecordingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRecordingManager.swift; sourceTree = "<group>"; };
+		9BEDE55B2FFE010B00E7AC94 /* Transcript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transcript.swift; sourceTree = "<group>"; };
+		9BEDE55E2FFE012700E7AC94 /* VoiceProcessingRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceProcessingRecorder.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9B54F62E2FFE077C00A6A5CF /* Exceptions for "WhisperKeyboard" folder in "WhisperKeyboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9BEDE5062FFDF20600E7AC94 /* WhisperKeyboard */;
+		};
+		9BEDE53D2FFDF22200E7AC94 /* Exceptions for "WhisperKeyboard_KeyboardExtension" folder in "WhisperKeyboard_KeyboardExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9BEDE5342FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9BEDE5092FFDF20600E7AC94 /* WhisperKeyboard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9B54F62E2FFE077C00A6A5CF /* Exceptions for "WhisperKeyboard" folder in "WhisperKeyboard" target */,
+			);
+			path = WhisperKeyboard;
+			sourceTree = "<group>";
+		};
+		9BEDE5362FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9BEDE53D2FFDF22200E7AC94 /* Exceptions for "WhisperKeyboard_KeyboardExtension" folder in "WhisperKeyboard_KeyboardExtension" target */,
+			);
+			path = WhisperKeyboard_KeyboardExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9BEDE5042FFDF20600E7AC94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BEDE5552FFE008D00E7AC94 /* ArgmaxOSS in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BEDE5322FFDF22200E7AC94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BEDE54E2FFDF5ED00E7AC94 /* ArgmaxOSS in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9BEDE4FE2FFDF20600E7AC94 = {
+			isa = PBXGroup;
+			children = (
+				9BEDE54F2FFE006200E7AC94 /* Shared */,
+				9BEDE5092FFDF20600E7AC94 /* WhisperKeyboard */,
+				9BEDE5362FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */,
+				9BEDE5532FFE008D00E7AC94 /* Frameworks */,
+				9BEDE5082FFDF20600E7AC94 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9BEDE5082FFDF20600E7AC94 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9BEDE5072FFDF20600E7AC94 /* WhisperKeyboard.app */,
+				9BEDE5352FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9BEDE54F2FFE006200E7AC94 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9B54F6462FFE1F5900A6A5CF /* KeyboardAppBridge.swift */,
+				9BEDE55E2FFE012700E7AC94 /* VoiceProcessingRecorder.swift */,
+				9BEDE55B2FFE010B00E7AC94 /* Transcript.swift */,
+				9BEDE5582FFE00F800E7AC94 /* VoiceRecordingManager.swift */,
+				9BEDE5502FFE006700E7AC94 /* WhisperKitVideoTranscriber.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9BEDE5532FFE008D00E7AC94 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9BEDE5062FFDF20600E7AC94 /* WhisperKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BEDE5282FFDF20800E7AC94 /* Build configuration list for PBXNativeTarget "WhisperKeyboard" */;
+			buildPhases = (
+				9BEDE5032FFDF20600E7AC94 /* Sources */,
+				9BEDE5042FFDF20600E7AC94 /* Frameworks */,
+				9BEDE5052FFDF20600E7AC94 /* Resources */,
+				9BEDE5412FFDF22200E7AC94 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9BEDE53B2FFDF22200E7AC94 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9BEDE5092FFDF20600E7AC94 /* WhisperKeyboard */,
+			);
+			name = WhisperKeyboard;
+			packageProductDependencies = (
+				9BEDE5542FFE008D00E7AC94 /* ArgmaxOSS */,
+			);
+			productName = WhisperKeyboard;
+			productReference = 9BEDE5072FFDF20600E7AC94 /* WhisperKeyboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9BEDE5342FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BEDE53E2FFDF22200E7AC94 /* Build configuration list for PBXNativeTarget "WhisperKeyboard_KeyboardExtension" */;
+			buildPhases = (
+				9BEDE5312FFDF22200E7AC94 /* Sources */,
+				9BEDE5322FFDF22200E7AC94 /* Frameworks */,
+				9BEDE5332FFDF22200E7AC94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9BEDE5362FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */,
+			);
+			name = WhisperKeyboard_KeyboardExtension;
+			packageProductDependencies = (
+				9BEDE54D2FFDF5ED00E7AC94 /* ArgmaxOSS */,
+			);
+			productName = WhisperKeyboard_KeyboardExtension;
+			productReference = 9BEDE5352FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9BEDE4FF2FFDF20600E7AC94 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					9BEDE5062FFDF20600E7AC94 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					9BEDE5342FFDF22200E7AC94 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 9BEDE5022FFDF20600E7AC94 /* Build configuration list for PBXProject "WhisperKeyboard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9BEDE4FE2FFDF20600E7AC94;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9BEDE54C2FFDF5ED00E7AC94 /* XCRemoteSwiftPackageReference "WhisperKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9BEDE5082FFDF20600E7AC94 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9BEDE5062FFDF20600E7AC94 /* WhisperKeyboard */,
+				9BEDE5342FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9BEDE5052FFDF20600E7AC94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BEDE5332FFDF22200E7AC94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9BEDE5032FFDF20600E7AC94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BEDE5592FFE00F800E7AC94 /* VoiceRecordingManager.swift in Sources */,
+				9B54F6482FFE1F5F00A6A5CF /* KeyboardAppBridge.swift in Sources */,
+				9BEDE55D2FFE010B00E7AC94 /* Transcript.swift in Sources */,
+				9BEDE5512FFE007900E7AC94 /* WhisperKitVideoTranscriber.swift in Sources */,
+				9BEDE55F2FFE012700E7AC94 /* VoiceProcessingRecorder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BEDE5312FFDF22200E7AC94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BEDE5602FFE012700E7AC94 /* VoiceProcessingRecorder.swift in Sources */,
+				9BEDE5522FFE007900E7AC94 /* WhisperKitVideoTranscriber.swift in Sources */,
+				9B54F6472FFE1F5F00A6A5CF /* KeyboardAppBridge.swift in Sources */,
+				9BEDE55C2FFE010B00E7AC94 /* Transcript.swift in Sources */,
+				9BEDE55A2FFE00F800E7AC94 /* VoiceRecordingManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9BEDE53B2FFDF22200E7AC94 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9BEDE5342FFDF22200E7AC94 /* WhisperKeyboard_KeyboardExtension */;
+			targetProxy = 9BEDE53A2FFDF22200E7AC94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9BEDE5262FFDF20800E7AC94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B9P888266K;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9BEDE5272FFDF20800E7AC94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B9P888266K;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9BEDE5292FFDF20800E7AC94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WhisperKeyboard/WhisperKeyboard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B9P888266K;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhisperKeyboard/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "WhisperKeyboard needs microphone access to record dictation audio.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aryanrogye.WhisperKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9BEDE52A2FFDF20800E7AC94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WhisperKeyboard/WhisperKeyboard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B9P888266K;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhisperKeyboard/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "WhisperKeyboard needs microphone access to record dictation audio.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aryanrogye.WhisperKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9BEDE53F2FFDF22200E7AC94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WhisperKeyboard_KeyboardExtension/WhisperKeyboard_KeyboardExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B9P888266K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhisperKeyboard_KeyboardExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WhisperKeyboard_KeyboardExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aryanrogye.WhisperKeyboard.WhisperKeyboard-KeyboardExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9BEDE5402FFDF22200E7AC94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WhisperKeyboard_KeyboardExtension/WhisperKeyboard_KeyboardExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B9P888266K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WhisperKeyboard_KeyboardExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WhisperKeyboard_KeyboardExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aryanrogye.WhisperKeyboard.WhisperKeyboard-KeyboardExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9BEDE5022FFDF20600E7AC94 /* Build configuration list for PBXProject "WhisperKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BEDE5262FFDF20800E7AC94 /* Debug */,
+				9BEDE5272FFDF20800E7AC94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9BEDE5282FFDF20800E7AC94 /* Build configuration list for PBXNativeTarget "WhisperKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BEDE5292FFDF20800E7AC94 /* Debug */,
+				9BEDE52A2FFDF20800E7AC94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9BEDE53E2FFDF22200E7AC94 /* Build configuration list for PBXNativeTarget "WhisperKeyboard_KeyboardExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BEDE53F2FFDF22200E7AC94 /* Debug */,
+				9BEDE5402FFDF22200E7AC94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9BEDE54C2FFDF5ED00E7AC94 /* XCRemoteSwiftPackageReference "WhisperKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/argmaxinc/WhisperKit";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9BEDE54D2FFDF5ED00E7AC94 /* ArgmaxOSS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9BEDE54C2FFDF5ED00E7AC94 /* XCRemoteSwiftPackageReference "WhisperKit" */;
+			productName = ArgmaxOSS;
+		};
+		9BEDE5542FFE008D00E7AC94 /* ArgmaxOSS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9BEDE54C2FFDF5ED00E7AC94 /* XCRemoteSwiftPackageReference "WhisperKit" */;
+			productName = ArgmaxOSS;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9BEDE4FF2FFDF20600E7AC94 /* Project object */;
+}
