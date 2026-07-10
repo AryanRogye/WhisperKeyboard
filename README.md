@@ -91,7 +91,10 @@ Audio is recorded and transcribed locally. The current implementation does not u
 
 ## Current status
 
-WhisperKeyboard is a development prototype. The keyboard currently opens its containing app through an internal system API, which may be unsuitable for App Store distribution and can change in future iOS releases. Test the complete workflow on a physical device before relying on it.
+WhisperKeyboard is a development prototype. Test the complete workflow on a physical device before relying on it.
+
+> [!WARNING]
+> **This implementation is not safe to submit to the App Store.** The keyboard uses Apple's private `LSApplicationWorkspace` API to open its containing app. Private API usage is not App Store compliant, is likely to cause rejection during review, and may stop working in future iOS releases. Replace this mechanism with a supported public API before attempting App Store distribution.
 
 ## Built with
 
